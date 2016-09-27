@@ -1,4 +1,4 @@
 Course:
 Title:
 
-Moderator: @SufiAhmed 
+Moderator: @SufiAhmedHamim
