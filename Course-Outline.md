@@ -1,6 +1,6 @@
 Welcome to the SEO-Workplace 'Course Outline!'
 
-1. SEO Basics
+1. [SEO Basics](https://goo.gl/RzF8WA)
 2. Keyword Research
 3. On-Page Optimization
 4. Content Optimization
