@@ -1,4 +1,9 @@
-Course:
-Title:
+### Course: Search Engine Optimization
+#### Title: SEO Workplace
 
-Moderator: @SufiAhmedHamim
+**Lead Trainer: @NaSabbir**
+**Moderator: @SufiAhmedHamim**
+
+_Authorization by DIU (proposed)_
+
+
