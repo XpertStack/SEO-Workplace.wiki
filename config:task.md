@@ -35,9 +35,8 @@ SEO-Workplace এ টাস্ক জমা দেওয়ার নিয়মা�
 
 ![যেমন এভাবে](https://i.imgur.com/DzyGXtz.png)
 
-
-9. নিচের  Add a node এ লিখবেন This is my Task বা অন্য কিছু। এরপর send করে দিলেই আপনার মুক্তি :laughing: 
+:nine: নিচের  Add a node এ লিখবেন This is my Task বা অন্য কিছু। এরপর send করে দিলেই আপনার মুক্তি :laughing: 
 
 ![যেমন এভাবে](https://i.imgur.com/rpIvAQa.png)
 
-লিখেছেনঃ :rocket: [https://www.facebook.com/amirhossainrhidoy](Amir Hossain Rhidoy)
+লিখেছেনঃ :rocket:  [https://www.facebook.com/amirhossainrhidoy](Amir Hossain Rhidoy)
