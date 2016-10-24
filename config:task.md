@@ -39,4 +39,4 @@ SEO-Workplace এ টাস্ক জমা দেওয়ার নিয়মা�
 
 ![যেমন এভাবে](https://i.imgur.com/rpIvAQa.png)
 
-লিখেছেনঃ :rocket:  [https://www.facebook.com/amirhossainrhidoy](Amir Hossain Rhidoy)
+লিখেছেনঃ :rocket:  [Amir Hossain Hridoy](https://www.facebook.com/amirhossainrhidoy)
