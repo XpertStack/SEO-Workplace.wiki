@@ -1,31 +1,17 @@
 ### Course: Search Engine Optimization
 #### Title: SEO Workplace
 
-**Lead Trainer: @NaSabbir**
+**Lead Trainer: [Nazir Ahmed Sabbir](https://www.facebook.com/NaSb.1151)**
 
-**Moderator: @SufiAhmedHamim**
+**Moderator: [Sufi Ahmed Hamim](https://www.facebook.com/sufiahmed.hamim)**
 
-### SW-Team Details
+### SW-Team Structure
 
 * Name: 
 
-* Mentor
+* Coach
 
-* _Mentee: _
-
-1.
-
-2.
-
-3.
-
-4.
-
-
-
-
-
-
+* Trainee:
 
 
 
@@ -35,5 +21,3 @@
 
 
 _Authorization by DIU (proposed)_
-
-
